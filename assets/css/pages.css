@@ -1373,6 +1373,26 @@
     font-size: 0.9rem;
 }
 
+.concept-link {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    margin-top: 14px;
+    color: var(--violet);
+    font-size: 0.9rem;
+    font-weight: 700;
+}
+
+.concept-link:hover,
+.concept-link:focus-visible {
+    text-decoration: underline;
+}
+
+.concept-link svg {
+    width: 15px;
+    height: 15px;
+}
+
 .concept-intro {
     display: grid;
     grid-template-columns: minmax(0, 1fr) auto;
@@ -2128,6 +2148,10 @@ body {
     color: var(--muted);
     font-size: 0.75rem;
     opacity: 0.75;
+}
+
+.app-feature .screen-note {
+    margin: 18px 0 0;
 }
 
 @media (max-width: 720px) {

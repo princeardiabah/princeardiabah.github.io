@@ -30,6 +30,9 @@ LinkedIn: https://www.linkedin.com/in/prince-ardiabah-14b9171a9
 - MallTime GH (https://malltime-gh.onrender.com/): a walkable 3D virtual mall where sellers rent a unit and shoppers browse, chat and buy
 - AI Systems Builder (https://mentorship-platform-eta-three.vercel.app/): learning platform for his AI automation mentorship, with online enrolment and MoMo/card payments (https://mentorship-platform-eta-three.vercel.app/enrol)
 - U-Wash GH (https://uwashgh.com/) and Digital Wizard (https://mydigitalwizard.vercel.app/)
+- Client websites: Valentino's Auto Wash, a touchless and self-serve car wash in Kamloops, Canada (https://valentinosautowash.com/), and Fresh & Reddy, an office coffee service in Vancouver (https://freshandreddy.com/)
+- Ellen's Day: a private family web app with routines, timers, a diary, games and family chat (no public link)
+- Side projects: Pip, an AI companion for the Mac desktop (a personal project); an AI Twin built for his DevFest Kumasi talk (https://prince-ai-twin.onrender.com/); and Built Live, two apps built with six strangers in under 90 minutes at Google, Accra (https://built-live-three.vercel.app/)
 
 ## Credentials
 
