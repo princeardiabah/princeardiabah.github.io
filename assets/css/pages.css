@@ -2856,3 +2856,66 @@ body {
     .built-live-strip { grid-auto-flow: column; grid-template-columns: none; grid-auto-columns: 78%; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 6px; }
     .built-live-strip figure { scroll-snap-align: start; }
 }
+
+/* Hire page */
+.hire-list {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.hire-list > div {
+    padding: 22px;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    background: rgba(6, 5, 16, 0.9);
+}
+
+.hire-list b {
+    display: block;
+    font-size: 1.05rem;
+}
+
+.hire-list em {
+    display: block;
+    margin: 4px 0 10px;
+    color: var(--violet);
+    font-size: 0.85rem;
+    font-style: normal;
+    font-weight: 600;
+}
+
+.hire-list p {
+    color: var(--muted);
+    font-size: 0.92rem;
+}
+
+.hire-voices {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.hire-voices .voice {
+    width: auto;
+    max-width: none;
+}
+
+#proof .section-lede a {
+    color: var(--violet);
+    font-weight: 600;
+}
+
+@media (max-width: 900px) {
+    .hire-list,
+    .hire-voices { grid-template-columns: minmax(0, 1fr); }
+}
+
+/* Hire page: headline first, summary after it, on phones */
+@media (max-width: 720px) {
+    .page-hero-grid > .insight-panel {
+        order: 10;
+        margin-top: 28px;
+        text-align: left;
+    }
+}
